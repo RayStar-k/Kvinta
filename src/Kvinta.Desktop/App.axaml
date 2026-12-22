@@ -1,0 +1,164 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="Kvinta.Desktop.App" RequestedThemeVariant="Dark">
+  <Application.Resources>
+    <ResourceDictionary>
+      <ResourceDictionary.ThemeDictionaries>
+        <ResourceDictionary x:Key="Dark">
+          <SolidColorBrush x:Key="Canvas">#131619</SolidColorBrush>
+          <SolidColorBrush x:Key="Surface">#191D21</SolidColorBrush>
+          <SolidColorBrush x:Key="Soft">#24292E</SolidColorBrush>
+          <SolidColorBrush x:Key="Hover">#30363C</SolidColorBrush>
+          <SolidColorBrush x:Key="Line">#30353B</SolidColorBrush>
+          <SolidColorBrush x:Key="Edge">#454D56</SolidColorBrush>
+          <SolidColorBrush x:Key="Ink">#F5F7F9</SolidColorBrush>
+          <SolidColorBrush x:Key="Body">#CED5DC</SolidColorBrush>
+          <SolidColorBrush x:Key="Muted">#A0AAB5</SolidColorBrush>
+          <SolidColorBrush x:Key="AccentInk">#73E8C7</SolidColorBrush>
+          <SolidColorBrush x:Key="Selected">#23463F</SolidColorBrush>
+          <SolidColorBrush x:Key="Danger">#FFA296</SolidColorBrush>
+          <SolidColorBrush x:Key="MajorRing">#262D32</SolidColorBrush>
+          <SolidColorBrush x:Key="MinorRing">#1D2429</SolidColorBrush>
+          <SolidColorBrush x:Key="Hub">#101316</SolidColorBrush>
+          <SolidColorBrush x:Key="Mood">#212632</SolidColorBrush>
+          <SolidColorBrush x:Key="MoodInk">#C3BEFF</SolidColorBrush>
+        </ResourceDictionary>
+        <ResourceDictionary x:Key="Light">
+          <SolidColorBrush x:Key="Canvas">#F6F8F9</SolidColorBrush>
+          <SolidColorBrush x:Key="Surface">#FFFFFF</SolidColorBrush>
+          <SolidColorBrush x:Key="Soft">#EBEFF2</SolidColorBrush>
+          <SolidColorBrush x:Key="Hover">#DAE3E7</SolidColorBrush>
+          <SolidColorBrush x:Key="Line">#D9E1E5</SolidColorBrush>
+          <SolidColorBrush x:Key="Edge">#AFBAC3</SolidColorBrush>
+          <SolidColorBrush x:Key="Ink">#151D25</SolidColorBrush>
+          <SolidColorBrush x:Key="Body">#34434E</SolidColorBrush>
+          <SolidColorBrush x:Key="Muted">#536370</SolidColorBrush>
+          <SolidColorBrush x:Key="AccentInk">#08614F</SolidColorBrush>
+          <SolidColorBrush x:Key="Selected">#C9F0E5</SolidColorBrush>
+          <SolidColorBrush x:Key="Danger">#A32529</SolidColorBrush>
+          <SolidColorBrush x:Key="MajorRing">#E3E9ED</SolidColorBrush>
+          <SolidColorBrush x:Key="MinorRing">#EDF1F4</SolidColorBrush>
+          <SolidColorBrush x:Key="Hub">#FFFFFF</SolidColorBrush>
+          <SolidColorBrush x:Key="Mood">#EBEBFC</SolidColorBrush>
+          <SolidColorBrush x:Key="MoodInk">#544694</SolidColorBrush>
+        </ResourceDictionary>
+      </ResourceDictionary.ThemeDictionaries>
+      <SolidColorBrush x:Key="Mint">#70E8C6</SolidColorBrush>
+      <SolidColorBrush x:Key="OnMint">#0E302B</SolidColorBrush>
+    </ResourceDictionary>
+  </Application.Resources>
+  <Application.Styles>
+    <FluentTheme>
+      <FluentTheme.Palettes>
+        <ColorPaletteResources x:Key="Light" Accent="#007D65" />
+        <ColorPaletteResources x:Key="Dark" Accent="#70E8C6" />
+      </FluentTheme.Palettes>
+    </FluentTheme>
+    <Style Selector="Window">
+      <Setter Property="Background" Value="{DynamicResource Canvas}"/>
+      <Setter Property="Foreground" Value="{DynamicResource Ink}"/>
+      <Setter Property="FontFamily" Value="avares://Avalonia.Fonts.Inter/Assets#Inter"/>
+      <Setter Property="FontSize" Value="14"/>
+      <Setter Property="Icon" Value="/Assets/Kvinta.ico"/>
+    </Style>
+    <Style Selector="Button">
+      <Setter Property="Cursor" Value="Hand"/>
+      <Setter Property="CornerRadius" Value="8"/>
+      <Setter Property="VerticalContentAlignment" Value="Center"/>
+      <Setter Property="HorizontalContentAlignment" Value="Center"/>
+      <Setter Property="VerticalAlignment" Value="Center"/>
+    </Style>
+    <Style Selector="Button.tool">
+      <Setter Property="MinHeight" Value="36"/>
+      <Setter Property="Foreground" Value="{DynamicResource Body}"/>
+      <Setter Property="BorderThickness" Value="0"/>
+      <Setter Property="Background" Value="Transparent"/>
+      <Setter Property="Padding" Value="11,6"/>
+      <Setter Property="Template">
+        <ControlTemplate>
+          <ContentPresenter x:Name="PART_ContentPresenter"
+                            Content="{TemplateBinding Content}" ContentTemplate="{TemplateBinding ContentTemplate}"
+                            Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}"
+                            BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="{TemplateBinding CornerRadius}"
+                            Padding="{TemplateBinding Padding}"
+                            HorizontalContentAlignment="{TemplateBinding HorizontalContentAlignment}"
+                            VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}"/>
+        </ControlTemplate>
+      </Setter>
+    </Style>
+    <Style Selector="Button.tool.icon">
+      <Setter Property="Width" Value="36"/>
+      <Setter Property="Padding" Value="0"/>
+    </Style>
+    <Style Selector="Button.tool.box">
+      <Setter Property="Background" Value="{DynamicResource Soft}"/>
+      <Setter Property="Foreground" Value="{DynamicResource Ink}"/>
+    </Style>
+    <Style Selector="Button.tool.active">
+      <Setter Property="Background" Value="{DynamicResource Selected}"/>
+      <Setter Property="Foreground" Value="{DynamicResource AccentInk}"/>
+    </Style>
+    <Style Selector="Button.tool:pointerover /template/ ContentPresenter">
+      <Setter Property="Background" Value="{DynamicResource Hover}"/>
+    </Style>
+    <Style Selector="Button.tool:pressed /template/ ContentPresenter">
+      <Setter Property="Background" Value="{DynamicResource Selected}"/>
+    </Style>
+    <Style Selector="Button.tool:disabled">
+      <Setter Property="Opacity" Value=".38"/>
+      <Setter Property="Cursor" Value="Arrow"/>
+    </Style>
+    <Style Selector="Button.tool.primary">
+      <Setter Property="Background" Value="{DynamicResource Mint}"/>
+      <Setter Property="Foreground" Value="{DynamicResource OnMint}"/>
+      <Setter Property="FontWeight" Value="SemiBold"/>
+      <Setter Property="Padding" Value="16,8"/>
+    </Style>
+    <Style Selector="Button.tool.primary:pointerover /template/ ContentPresenter">
+      <Setter Property="Background" Value="#93F0D8"/>
+      <Setter Property="Foreground" Value="{DynamicResource OnMint}"/>
+    </Style>
+    <Style Selector="Button.tool.primary:pressed /template/ ContentPresenter">
+      <Setter Property="Background" Value="#42C5A3"/>
+      <Setter Property="Foreground" Value="{DynamicResource OnMint}"/>
+    </Style>
+    <Style Selector="Button.tool:focus-visible /template/ ContentPresenter">
+      <Setter Property="BorderBrush" Value="{DynamicResource AccentInk}"/>
+      <Setter Property="BorderThickness" Value="2"/>
+    </Style>
+    <Style Selector="TextBlock.heading">
+      <Setter Property="FontSize" Value="20"/>
+      <Setter Property="FontWeight" Value="SemiBold"/>
+      <Setter Property="VerticalAlignment" Value="Center"/>
+      <Setter Property="LetterSpacing" Value="-0.35"/>
+    </Style>
+    <Style Selector="TextBlock.subtle">
+      <Setter Property="FontSize" Value="13"/>
+      <Setter Property="Foreground" Value="{DynamicResource Muted}"/>
+    </Style>
+    <Style Selector="TextBlock.overline">
+      <Setter Property="FontSize" Value="11.5"/>
+      <Setter Property="FontWeight" Value="SemiBold"/>
+      <Setter Property="LetterSpacing" Value="1"/>
+      <Setter Property="Foreground" Value="{DynamicResource Muted}"/>
+    </Style>
+    <Style Selector="TextBox">
+      <Style.Resources>
+        <x:Double x:Key="TextControlPlaceholderOpacity">1</x:Double>
+        <SolidColorBrush x:Key="TextControlPlaceholderForegroundFocused" Color="#78838E"/>
+      </Style.Resources>
+      <Setter Property="SelectionBrush" Value="{DynamicResource Mint}"/>
+      <Setter Property="SelectionForegroundBrush" Value="{DynamicResource OnMint}"/>
+      <Setter Property="CornerRadius" Value="8"/>
+      <Setter Property="MinHeight" Value="40"/>
+      <Setter Property="VerticalContentAlignment" Value="Center"/>
+    </Style>
+    <Style Selector="TextBox /template/ TextBlock#PART_Watermark, TextBox:focus /template/ TextBlock#PART_Watermark">
+      <Setter Property="Foreground" Value="{DynamicResource Muted}"/>
+      <Setter Property="Opacity" Value="1"/>
+    </Style>
+    <Style Selector="ToolTip">
+      <Setter Property="MaxWidth" Value="360"/>
+    </Style>
+  </Application.Styles>
+</Application>
