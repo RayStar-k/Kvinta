@@ -10,7 +10,7 @@ dotnet run --project src/Kvinta.Desktop -- --empty
 
 Нажмите **1, 5, 6** или выберите **C → G → Am** на круге. Под ним видны семь вариантов следующего аккорда. Для каждого варианта редактор рассчитывает, как изменится характер фразы.
 
-Наведите курсор на **IV (F)**. У Am и F две общие ноты, ля и до. Чтобы послушать переход, зажмите **Shift** и нажмите на сектор F. Чтобы добавить аккорд, нажмите **4**.
+Наведите курсор на **IV (F)**. У Am и F две общие ноты, ля и до. Чтобы послушать F отдельно, зажмите **Shift** и нажмите на сектор F. Чтобы добавить аккорд, нажмите **4**.
 
 ![Подсказка для четвёртой ступени](forecast.png)
 
@@ -41,11 +41,11 @@ dotnet run --project src/Kvinta.Desktop -- --empty
 
 ## Открыть сеанс в консоли
 
-Сохраните последовательность через **Ctrl+S** под именем `song.json` в папке `Kvinta`. Из этой папки выполните команды ниже.
+Сохраните последовательность через **Ctrl+S** под именем `song.json` в папке `Kvinta/artifacts`. При необходимости создайте папку `artifacts`. Из каталога `Kvinta` выполните команды ниже.
 
 ```sh
-dotnet run --project src/Kvinta.Cli -- analyze --state song.json
-dotnet run --project src/Kvinta.Cli -- export --state song.json --wav song.wav --midi song.mid
+dotnet run --project src/Kvinta.Cli -- analyze --state artifacts/song.json
+dotnet run --project src/Kvinta.Cli -- export --state artifacts/song.json --wav artifacts/song.wav --midi artifacts/song.mid
 ```
 
 В [блокноте с примерами](../DEMO.ipynb) можно сравнить обе тональности и послушать ещё один фрагмент с заданными длительностями.
