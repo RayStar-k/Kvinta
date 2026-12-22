@@ -1,0 +1,115 @@
+[
+  {
+    "Source": "https://guitarchordslibrary.org/learn/song-examples",
+    "Examples": [
+      { "Title": "Let It Be", "Artist": "The Beatles", "Part": "Начало куплета", "Key": "C", "Sequence": "C G Am F" },
+      { "Title": "With or Without You", "Artist": "U2", "Part": "Основной цикл", "Key": "D", "Sequence": "D A Bm G" },
+      { "Title": "Someone Like You", "Artist": "Adele", "Part": "Начало припева", "Key": "A", "Sequence": "A E F#m D" },
+      { "Title": "She Will Be Loved", "Artist": "Maroon 5", "Part": "Припев", "Key": "Eb", "Sequence": "Eb Bb Cm Ab" }
+    ]
+  },
+  {
+    "Source": "https://songnotes.net/lessons/78/",
+    "Examples": [
+      { "Title": "Despacito", "Artist": "Luis Fonsi & Daddy Yankee", "Part": "Основной цикл", "Key": "Bm", "Sequence": "Bm G D A" }
+    ]
+  },
+  {
+    "Source": "https://litville.com/songs/coldplay/viva-la-vida",
+    "Examples": [
+      { "Title": "Viva la Vida", "Artist": "Coldplay", "Part": "Основа в трезвучиях", "Key": "Ab", "Sequence": "Db Eb Ab Fm" }
+    ]
+  },
+  {
+    "Source": "https://music.sneznyj.com/songs/vyhoda-net/",
+    "Examples": [
+      { "Title": "Выхода нет", "Artist": "Сплин", "Part": "Куплет", "Key": "Em", "Sequence": "C G D Em" },
+      { "Title": "Выхода нет", "Artist": "Сплин", "Part": "Припев", "Key": "Em", "Sequence": "Em C G D" }
+    ]
+  },
+  {
+    "Source": "https://music.sneznyj.com/songs/zvezda-po-imeni-solnce/",
+    "Examples": [
+      { "Title": "Звезда по имени Солнце", "Artist": "Кино", "Part": "Куплет", "Key": "Am", "Sequence": "Am:8 C:8 Dm:8 G:8" }
+    ]
+  },
+  {
+    "Source": "https://music.sneznyj.com/songs/pachka-sigaret/",
+    "Examples": [
+      { "Title": "Пачка сигарет", "Artist": "Кино", "Part": "Куплет и припев", "Key": "Em", "Sequence": "Am:2 C:2 D:2 Em:2" }
+    ]
+  },
+  {
+    "Source": "https://music.sneznyj.com/songs/vosmiklassnica/",
+    "Examples": [
+      { "Title": "Восьмиклассница", "Artist": "Кино", "Part": "Первая половина куплета", "Key": "Am", "Sequence": "Am:2 Em:2 C:2 G:2" },
+      { "Title": "Восьмиклассница", "Artist": "Кино", "Part": "Припев", "Key": "Am", "Sequence": "F:2 G:2 C:2 Am:2" }
+    ]
+  },
+  {
+    "Source": "https://music.sneznyj.com/songs/gruppa-krovi/",
+    "Examples": [
+      { "Title": "Группа крови", "Artist": "Кино", "Part": "Куплет в разборе", "Key": "Am", "Sequence": "Am Em Am G" },
+      { "Title": "Группа крови", "Artist": "Кино", "Part": "Припев в разборе", "Key": "Am", "Sequence": "Am Em Dm G" }
+    ]
+  },
+  {
+    "Source": "https://music.sneznyj.com/songs/polkovniku-nikto-ne-pishet/",
+    "Examples": [
+      { "Title": "Полковнику никто не пишет", "Artist": "Би-2", "Part": "Куплет в разборе", "Key": "Am", "Sequence": "Am F Dm7 E7" },
+      { "Title": "Полковнику никто не пишет", "Artist": "Би-2", "Part": "Припев в разборе", "Key": "Am", "Sequence": "Am F Am G" }
+    ]
+  },
+  {
+    "Source": "https://music.sneznyj.com/songs/kukushka/",
+    "Examples": [
+      { "Title": "Кукушка", "Artist": "Кино", "Part": "Вступление", "Key": "Am", "Sequence": "Am C G:8" },
+      { "Title": "Кукушка", "Artist": "Кино", "Part": "Припев", "Key": "Am", "Sequence": "G Fmaj7 Am Am7" }
+    ]
+  },
+  {
+    "Source": "https://songnotes.net/lessons/60/",
+    "Examples": [
+      { "Title": "Shape of You", "Artist": "Ed Sheeran", "Part": "Основной цикл", "Key": "C#m", "Sequence": "C#m:2 F#m:2 A:2 B:2" }
+    ]
+  },
+  {
+    "Source": "https://fretboard.tools/chord-progressions/pachelbel-canon",
+    "Examples": [
+      { "Title": "Канон ре мажор", "Artist": "Иоганн Пахельбель", "Part": "Гармоническая основа", "Key": "D", "Sequence": "D:2 A:2 Bm:2 F#m:2 G:2 D:2 G:2 A:2" }
+    ]
+  },
+  {
+    "Source": "https://www.nathanielschool.com/lessons/stand-by-me-bass-line-tutorial-counting-and-positions/",
+    "Examples": [
+      { "Title": "Stand by Me", "Artist": "Ben E. King", "Part": "Басовый ход", "Key": "A", "Sequence": "A:8 F#m:8 D E" }
+    ]
+  },
+  {
+    "Source": "https://maximsguitarworkshop.com/songs_with_common_chord_progressions/",
+    "Examples": [
+      { "Title": "Don’t Stop Believin’", "Artist": "Journey", "Part": "Начало вступления", "Key": "E", "Sequence": "E B C#m A" },
+      { "Title": "Zombie", "Artist": "The Cranberries", "Part": "Цикл без обращения баса", "Key": "Em", "Sequence": "Em C G D" },
+      { "Title": "Numb", "Artist": "Linkin Park", "Part": "Вступление в трезвучиях", "Key": "F#m", "Sequence": "F#m D A E" },
+      { "Title": "Poker Face", "Artist": "Lady Gaga", "Part": "Припев", "Key": "G#m", "Sequence": "G#m E B F#" },
+      { "Title": "Save Tonight", "Artist": "Eagle-Eye Cherry", "Part": "Вступление", "Key": "Am", "Sequence": "Am F C G" },
+      { "Title": "Every Breath You Take", "Artist": "The Police", "Part": "Вступление в трезвучиях", "Key": "Ab", "Sequence": "Ab Fm Db Eb" },
+      { "Title": "The Reason", "Artist": "Hoobastank", "Part": "Припев", "Key": "E", "Sequence": "E C#m A B" },
+      { "Title": "Twist and Shout", "Artist": "The Beatles", "Part": "Основной ход", "Key": "D", "Sequence": "D:2 G:2 A" },
+      { "Title": "Wild Thing", "Artist": "The Troggs", "Part": "Куплет", "Key": "A", "Sequence": "A D E D" },
+      { "Title": "Born in the U.S.A.", "Artist": "Bruce Springsteen", "Part": "Вступление", "Key": "B", "Sequence": "B E" },
+      { "Title": "Don’t Look Back in Anger", "Artist": "Oasis", "Part": "Вступление", "Key": "C", "Sequence": "C F" },
+      { "Title": "Still Into You", "Artist": "Paramore", "Part": "Куплет", "Key": "F", "Sequence": "F Dm" },
+      { "Title": "All My Loving", "Artist": "The Beatles", "Part": "Начало куплета", "Key": "E", "Sequence": "F#m B E" },
+      { "Title": "Sunday Morning", "Artist": "Maroon 5", "Part": "Основа куплета", "Key": "C", "Sequence": "Dm7 G7 Cmaj7:8" },
+      { "Title": "Sweet Home Alabama", "Artist": "Lynyrd Skynyrd", "Part": "Вступление", "Key": "G", "Sequence": "D:2 C:2 G" },
+      { "Title": "Back in Black", "Artist": "AC/DC", "Part": "Основа риффа", "Key": "E", "Sequence": "E D A" },
+      { "Title": "Hey Jude", "Artist": "The Beatles", "Part": "Начало коды", "Key": "F", "Sequence": "F Eb Bb" },
+      { "Title": "Livin’ on a Prayer", "Artist": "Bon Jovi", "Part": "Куплет", "Key": "Em", "Sequence": "Em C D" },
+      { "Title": "Fear of the Dark", "Artist": "Iron Maiden", "Part": "Куплет", "Key": "Dm", "Sequence": "Dm Bb C" },
+      { "Title": "Hit the Road Jack", "Artist": "Ray Charles", "Part": "Басовый спуск", "Key": "G#m", "Sequence": "G#m F# E D#" },
+      { "Title": "Sultans of Swing", "Artist": "Dire Straits", "Part": "Куплет", "Key": "Dm", "Sequence": "Dm C Bb A" },
+      { "Title": "Let It Be", "Artist": "The Beatles", "Part": "Нисходящая связка", "Key": "C", "Sequence": "F Em Dm C" }
+    ]
+  }
+]
