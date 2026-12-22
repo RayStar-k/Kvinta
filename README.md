@@ -2,17 +2,30 @@
 
 В «Квинте» можно подобрать аккорды на кварто-квинтовом круге, послушать их в разных ритмах и сохранить результат в WAV или MIDI. Редактор ищет похожие фразы во встроенном каталоге песен, в том числе в других тональностях.
 
+[Android APK](https://github.com/RayStar-k/Kvinta/releases/latest/download/Kvinta.apk) · [Windows x64](https://github.com/RayStar-k/Kvinta/releases/latest/download/Kvinta-win-x64.zip) · [Linux AppImage](https://github.com/RayStar-k/Kvinta/releases/latest/download/Kvinta-x86_64.AppImage) · [Linux tar.gz](https://github.com/RayStar-k/Kvinta/releases/latest/download/Kvinta-linux-x64.tar.gz) · [Все файлы релиза](https://github.com/RayStar-k/Kvinta/releases/latest)
+
 [Разбор четырёх аккордов](docs/DEMO.md) · [Примеры со звуком](DEMO.ipynb) · [Готовые последовательности](examples/)
 
 ![Кварто-квинтовый круг, C — G — Am — F, подсказки и совпадения с песнями](docs/studio.png)
 
 ## Запуск
 
-В готовой сборке распакуйте архив целиком. В Windows x64 откройте `Kvinta.Desktop.exe`, в Linux x64 запустите `./Kvinta.Desktop`. Среда .NET, записи инструментов и каталог входят в комплект. Для живого звука нужен работающий аудиовыход. Без него доступны анализ и экспорт.
+**Android 7.0 и новее.** Установите `Kvinta.apk` на устройство с процессором ARM64 или x86-64. [Первый запуск и сборка APK](ANDROID.md).
+
+**Linux x64, AppImage.** В папке загрузок выполните
+
+```sh
+chmod +x Kvinta-x86_64.AppImage
+./Kvinta-x86_64.AppImage
+```
+
+Для запуска из терминала без графического интерфейса используйте `./Kvinta-x86_64.AppImage --cli --help`. Если в системе нет FUSE, добавьте `--appimage-extract-and-run` сразу после имени файла.
+
+**Архив для Windows или Linux.** Распакуйте архив целиком. В Windows x64 откройте `Kvinta.Desktop.exe`, в Linux x64 запустите `./Kvinta.Desktop`. Среда .NET, записи инструментов и каталог входят в комплект. Для живого звука нужен работающий аудиовыход. Без него доступны анализ и экспорт.
 
 Для работы с исходниками нужен .NET 10 SDK. Откройте корень репозитория в VS Code и выберите профиль **Квинта · интерактивный круг** либо откройте [Kvinta.slnx](Kvinta.slnx) в Visual Studio 2026 и назначьте `Kvinta.Desktop` запускаемым проектом. При первой сборке NuGet загрузит пакеты.
 
-В папке `Kvinta` выполните
+В корне репозитория выполните
 
 ```sh
 dotnet run --project src/Kvinta.Desktop
@@ -120,7 +133,7 @@ dotnet run --project src/Kvinta.Desktop
 
 ## Командная строка
 
-Команды ниже выполняются из папки `Kvinta`. В распакованной сборке используйте `./Kvinta.Cli` или `.\Kvinta.Cli.exe` вместо `dotnet run --project src/Kvinta.Cli --`.
+Команды ниже выполняются из корня репозитория. В распакованной сборке используйте `./Kvinta.Cli` или `.\Kvinta.Cli.exe` вместо `dotnet run --project src/Kvinta.Cli --`.
 
 ```sh
 dotnet run --project src/Kvinta.Desktop -- --preset minor --loop
@@ -146,6 +159,7 @@ dotnet run --project src/Kvinta.Cli -- export --state example.json --wav example
 | --- | --- |
 | [Kvinta.Core](src/Kvinta.Core/) | Теория, неизменяемые снимки сеанса, редактор с историей, подсказки, каталог, сериализация и разбор параметров. Зависит только от .NET. |
 | [Kvinta.Sound](src/Kvinta.Sound/) | Раскладка голосов и баса, ритм, звуковой поток, вывод через SDL3, запись WAV и MIDI. |
+| [Kvinta.Android](src/Kvinta.Android) | Нативный интерфейс Android. [Сборка и подпись APK](ANDROID.md) |
 | [Kvinta.Desktop](src/Kvinta.Desktop/) | Графический клиент Avalonia. Круг отрисовывает собственный элемент управления `FifthsWheel`. |
 | [Kvinta.Cli](src/Kvinta.Cli/) | Консольный клиент на тех же библиотеках. Работает без графической среды. |
 | [Kvinta.Tests](tests/Kvinta.Tests/) | Тесты xUnit, включая ввод с клавиатуры и мыши в Avalonia без физического дисплея и звуковой карты. |
@@ -166,3 +180,7 @@ dotnet test Kvinta.slnx -c Release --no-build
 ./publish.sh linux-x64
 ./publish.sh win-x64
 ```
+
+Для сборки AppImage в Linux x64 установите [appimagetool](https://github.com/AppImage/appimagetool/releases) и выполните `./publish-appimage.sh`. При необходимости укажите путь к утилите в `APPIMAGETOOL`, а к локальному файлу `runtime-x86_64` — в `APPIMAGE_RUNTIME`. Скрипт соберёт Linux-версию и создаст `artifacts/Kvinta-x86_64.AppImage`.
+
+Для сборки APK запустите `./publish-android.sh` по [инструкции для Android](ANDROID.md). Для остальных сборок Android SDK не нужен.
