@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0": {
+      "SDL3-CS": {
+        "type": "Transitive",
+        "resolved": "3.4.2",
+        "contentHash": "n6TAJACALo/JOVjItB5Sve981U6AmH3vodepQRKP8mH3RL1eHNGTxbVq/RliJFu60uyJB4/pfI+/M255cUuyGQ=="
+      },
+      "SDL3-CS.Native": {
+        "type": "Transitive",
+        "resolved": "3.4.2",
+        "contentHash": "Auef0/QUXRNqJYK45/8DNwTNPyxaG4R1s0zjjvyU3lKRi9hj+E6ygQ0Iw9Fj9Qw1eystK6puhtSkLhkJUH/V3w=="
+      },
+      "kvinta.core": {
+        "type": "Project"
+      },
+      "kvinta.sound": {
+        "type": "Project",
+        "dependencies": {
+          "Kvinta.Core": "[1.0.0, )",
+          "SDL3-CS": "[3.4.2, )",
+          "SDL3-CS.Native": "[3.4.2, )"
+        }
+      }
+    }
+  }
+}

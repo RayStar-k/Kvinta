@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Kvinta.Core/Kvinta.Core.csproj" />
+    <ProjectReference Include="../Kvinta.Sound/Kvinta.Sound.csproj" />
+    <InternalsVisibleTo Include="Kvinta.Tests" />
+  </ItemGroup>
+</Project>
