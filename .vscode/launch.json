@@ -1,0 +1,33 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Квинта · интерактивный круг",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "Собрать Квинту",
+      "program": "${workspaceFolder}/src/Kvinta.Desktop/bin/Debug/net10.0/Kvinta.Desktop.dll",
+      "cwd": "${workspaceFolder}",
+      "args": [
+        "--preset",
+        "pop"
+      ]
+    },
+    {
+      "name": "Квинта · разбор в консоли",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "Собрать Квинту",
+      "program": "${workspaceFolder}/src/Kvinta.Cli/bin/Debug/net10.0/Kvinta.Cli.dll",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": [
+        "analyze",
+        "--chords",
+        "C G Am F",
+        "--transpose",
+        "2"
+      ]
+    }
+  ]
+}
