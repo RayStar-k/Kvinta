@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "key": "D",
+  "chords": [
+    "D:2",
+    "A:2",
+    "Bm:2",
+    "F#m:2",
+    "G:2",
+    "D:2",
+    "G:2",
+    "A:2"
+  ],
+  "selected": 0,
+  "bpm": 72,
+  "instrument": "piano",
+  "rhythm": "arpeggio",
+  "loop": false
+}

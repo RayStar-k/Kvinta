@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "key": "C",
+  "chords": [
+    "Dm7:2",
+    "G7:2",
+    "Cmaj7"
+  ],
+  "selected": 0,
+  "bpm": 84,
+  "instrument": "electric",
+  "rhythm": "block",
+  "loop": false
+}

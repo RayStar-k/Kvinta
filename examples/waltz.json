@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "key": "Am",
+  "chords": [
+    "Am:3",
+    "Dm:3",
+    "E7:3",
+    "Am:3"
+  ],
+  "selected": 0,
+  "bpm": 114,
+  "instrument": "piano",
+  "rhythm": "waltz",
+  "loop": false
+}

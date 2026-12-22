@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "key": "Am",
+  "chords": [
+    "Am",
+    "F",
+    "C",
+    "G"
+  ],
+  "selected": 0,
+  "bpm": 108,
+  "instrument": "guitar",
+  "rhythm": "arpeggio",
+  "loop": false
+}

@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "key": "C",
+  "chords": [
+    "C",
+    "G",
+    "Am",
+    "F"
+  ],
+  "selected": 0,
+  "bpm": 96,
+  "instrument": "piano",
+  "rhythm": "block",
+  "loop": false
+}

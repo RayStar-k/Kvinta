@@ -9,3 +9,6 @@
 *.webm binary
 *.opus binary
 *.pdf binary
+*.pcm binary
+*.mid binary
+licenses/*.txt -text -whitespace
