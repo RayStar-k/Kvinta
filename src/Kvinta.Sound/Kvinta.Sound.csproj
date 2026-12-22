@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../Kvinta.Core/Kvinta.Core.csproj" />
+    <PackageReference Include="SDL3-CS" Version="3.4.2" />
+    <PackageReference Include="SDL3-CS.Native" Version="3.4.2" />
+    <EmbeddedResource Include="Samples/**/*.pcm" />
+    <InternalsVisibleTo Include="Kvinta.Tests" />
+  </ItemGroup>
+</Project>
